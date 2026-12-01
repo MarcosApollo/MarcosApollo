@@ -11,7 +11,7 @@ Estudante do curso de análise e desenvolvimento de sistemas, tenho estudado lin
 ## Projeto em destaque
 **[Sistema de Clínica Médica](https://github.com/MarcosApollo/sistema-clinica-medica):** um projeto autodidata que fiz como desafio para aplicar os conceitos aprendidos, o programa possui cadastro de médicos e pacientes, agendamento de consultas, SQLite e API REST com Flask.
 
-**[Cabe no Bolso]([https://github.com/MarcosApollo/sistema-clinica-medica](https://github.com/MarcosApollo/cabe-no-bolso)):** um projeto referente a avalição pedagógica para universidade, nesse projeto criamos um programa que gerencia finanças com foco para organizar viagem, o programa conta com cadastro de participantes e despesas, possui interatividade com Java swing, possui persistência dos arquivos e uma tela de resumo que reúne as principais informações sobre a viagem.
+**[Cabe no Bolso](https://github.com/MarcosApollo/cabe-no-bolso):** um projeto referente a avalição pedagógica para universidade, nesse projeto criamos um programa que gerencia finanças com foco para organizar viagem, o programa conta com cadastro de participantes e despesas, possui interatividade com Java swing, possui persistência dos arquivos e uma tela de resumo que reúne as principais informações sobre a viagem.
 
 
 <!--
