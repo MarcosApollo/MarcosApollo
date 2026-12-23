@@ -1,31 +1,17 @@
 # Olá, eu sou Marcos Apollo 👋
 
-Estudante do curso de análise e desenvolvimento de sistemas, tenho estudado linguagem com Python e Java focado ne desenvolvimento back-end. Estou em buscar de aprimorar meu conhecimento e oportunidades como estagiário ou desenvolvedor júnior.
+Estudante de Análise e Desenvolvimento de Sistemas. Tenho estudado Python e Java com foco em desenvolvimento back-end. Estou em busca de aprimorar meus conhecimentos e de oportunidades como estagiário ou desenvolvedor júnior.
 
-## O que sei fazer
-- **Noções de programação:** POO, módulos, tratamento de erros, banco de dados
-- **Linguagem em estudo:** Python, Java
+## Conhecimentos/Pratica
+- **Programação:** POO, módulos, tratamento de erros
+- **Linguagens em estudo:** Python, Java
 - **Banco de dados:** SQLite
-- **APIs:** Noção básica sobre API'S como flask
-- **Ferramentas:** Git, GitHub, VS Code, Intellij
+- **APIs:** noções básicas de APIs REST (Flask e FastAPI)
+- **Ferramentas:** Git, GitHub, VS Code, IntelliJ
 
-## Projeto em destaque
-**[Sistema de Clínica Médica](https://github.com/MarcosApollo/sistema-clinica-medica):** um projeto autodidata, que fiz como desafio para aplicar os conceitos aprendidos, o programa possui cadastro de médicos e pacientes, agendamento de consultas, SQLite e API REST com Flask.
+## Projetos em destaque
+- **[Clientes e Pedidos API](https://github.com/MarcosApollo/clientes-pedidos-api)**  
+  Projeto de estudo com FastAPI + SQLite, incluindo CRUD de clientes e pedidos, validações e documentação automática no Swagger.
 
-**[Cabe no Bolso](https://github.com/MarcosApollo/cabe-no-bolso):** um projeto em grupo, referente a avalição pedagógica para universidade, nesse projeto criamos um programa que gerencia finanças com foco para organizar viagem, o programa conta com cadastro de participantes e despesas, possui interatividade com Java swing, possui persistência dos arquivos e uma tela de resumo que reúne as principais informações sobre a viagem.
-
-
-<!--
-**MarcosApollo/MarcosApollo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Cabe no Bolso](LINK_DO_REPOSITORIO](https://github.com/MarcosApollo/cabe-no-bolso))**  
+  Projeto em grupo desenvolvido em avaliação acadêmica. Aplicação para gerenciamento de finanças de viagem, com cadastro de participantes e despesas, interface em Java Swing, persistência de dados e tela de resumo da viagem.
